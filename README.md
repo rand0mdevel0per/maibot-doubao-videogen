@@ -263,7 +263,7 @@ MIT License
 
 ## 作者
 
-MaiBot Developer
+rand0mdevel0per & ClaudeAI
 
 ---
 
