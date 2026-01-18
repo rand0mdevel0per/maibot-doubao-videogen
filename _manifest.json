@@ -1,0 +1,42 @@
+{
+  "manifest_version": 1,
+  "name": "豆包视频生成插件",
+  "version": "1.0.0",
+  "description": "使用豆包 Seedance 模型生成视频的插件，支持文生视频、带音频视频生成功能喵",
+  "author": {
+    "name": "rand0mdevel0per",
+    "url": "https://github.com/rand0mdevel0per"
+  },
+  "license": "MIT",
+  "host_application": {
+    "min_version": "0.7.0",
+    "max_version": "0.8.0"
+  },
+  "homepage_url": "https://github.com/rand0mdevel0per/maibot_doubao_videogen",
+  "repository_url": "https://github.com/rand0mdevel0per/maibot_doubao_videogen",
+  "keywords": [
+    "视频生成",
+    "豆包",
+    "Seedance",
+    "AI视频",
+    "文生视频",
+    "volcengine",
+    "ark"
+  ],
+  "categories": [
+    "Content Generation",
+    "Multimedia"
+  ],
+  "default_locale": "zh-CN",
+  "plugin_info": {
+    "is_built_in": false,
+    "plugin_type": "general",
+    "components": [
+      {
+        "type": "command",
+        "name": "video_generation",
+        "description": "视频生成命令，支持命令行参数配置"
+      }
+    ]
+  }
+}
